@@ -188,7 +188,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(4,6,13,.85);backdrop-fil
 .devs-opts button{font:800 .92rem "Cairo",sans-serif;color:var(--silver);background:var(--bg2);border:1px solid rgba(207,211,218,.25);border-radius:10px;padding:7px 14px;cursor:pointer;transition:.2s}
 .devs-opts button:hover{border-color:var(--silver)}
 .devs-opts button[aria-checked=true]{background:linear-gradient(135deg,#fff,var(--silver));color:#111;border-color:transparent}
-.devs-note{display:block;color:var(--muted);font-size:.8rem}
+.devs-note{display:block;color:var(--muted);font-size:.8rem;text-wrap:balance}
 .durations{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:28px;color:var(--muted)}
 
 /* steps */
@@ -417,13 +417,13 @@ footer .brand img{height:90px}
             <li><i><svg><use href="#i-check"></use></svg></i><span data-i18n="s6">24/7 support</span></li>
           </ul>
           <div class="devs">
-            <span class="devs-title" data-i18n="dev_title">Use your subscription on more than one device at the same time</span>
+            <span class="devs-title" data-i18n="dev_title">How many devices do you want to use at the same time?</span>
             <div class="devs-opts" role="radiogroup">
               <button type="button" role="radio" data-dv="1" data-i18n="dv_1" aria-checked="true">1 device</button>
               <button type="button" role="radio" data-dv="2" data-i18n="dv_2" aria-checked="false">2 devices</button>
               <button type="button" role="radio" data-dv="3" data-i18n="dv_3" aria-checked="false">3 devices</button>
             </div>
-            <small class="devs-note" data-i18n="dev_note">Available with the 12-month plan only</small>
+            <small class="devs-note" data-i18n="dev_note">2 or 3 devices are available with the 12-month plan only</small>
           </div>
           <a class="btn btn-silver" data-wa="silver" target="_blank" rel="noopener" href="https://wa.me/96565759652?text=Hello%2C%20I'd%20like%20to%20subscribe%20to%20the%20Nanzbee4K%20Silver%20plan%20for%2012%20months"><svg><use href="#i-wa"></use></svg><span><bdi data-i18n="p_order_s">Order Nanzbee4K</bdi> <bdi class="pick pick-s">• 12 months</bdi></span></a>
           </div>
@@ -534,7 +534,7 @@ const T = {
   s_sub:"تناسب أغلب المشاهدين وبسعر مناسب",s_chip:"فضي",
   s1:"جودة عالية حتى 4K UHD",s2:"محتوى ترفيهي متنوع",s3:"مكتبة واسعة من الأفلام والمسلسلات",s4:"يعمل على جميع الأجهزة الذكية",s5:"تحديثات منتظمة للمحتوى",s6:"دعم فني على مدار الساعة",
   p_order_g:"اطلب Nanzbee8K",p_order_s:"اطلب Nanzbee4K",
-  p_dur:"اختر المدة ثم اضغط «اطلب»، ونرسل لك السعر والعروض عبر الواتساب",dur_title:"مدة الاشتراك",m1:"1 شهر",m3:"3 أشهر",m6:"6 أشهر",m12:"12 شهراً",for_:" لمدة ",fm1:"1 شهر",fm3:"3 أشهر",fm6:"6 أشهر",fm12:"12 شهراً",dev_title:"شغّل اشتراكك على أكثر من جهاز في نفس الوقت",dv_1:"جهاز واحد",dv_2:"جهازين",dv_3:"3 أجهزة",dev_note:"متوفر مع الاشتراك السنوي (12 شهراً) فقط",fdv_2:" لعدد جهازين",fdv_3:" لعدد 3 أجهزة",q10:"هل يمكن تشغيل الاشتراك على أكثر من جهاز بنفس الوقت؟",a10:"نعم، في باقة Nanzbee4K الفضية مع الاشتراك السنوي (12 شهراً) يمكنك اختيار جهاز واحد أو جهازين أو 3 أجهزة تعمل بنفس الوقت.",
+  p_dur:"اختر المدة ثم اضغط «اطلب»، ونرسل لك السعر والعروض عبر الواتساب",dur_title:"مدة الاشتراك",m1:"1 شهر",m3:"3 أشهر",m6:"6 أشهر",m12:"12 شهراً",for_:" لمدة ",fm1:"1 شهر",fm3:"3 أشهر",fm6:"6 أشهر",fm12:"12 شهراً",dev_title:"على كم جهاز تريد تشغيل اشتراكك في نفس الوقت؟",dv_1:"جهاز واحد",dv_2:"جهازين",dv_3:"3 أجهزة",dev_note:"جهازين أو 3 أجهزة متوفر مع الاشتراك السنوي (12 شهراً) فقط",fdv_2:" لعدد جهازين",fdv_3:" لعدد 3 أجهزة",q10:"هل يمكن تشغيل الاشتراك على أكثر من جهاز بنفس الوقت؟",a10:"نعم، في باقة Nanzbee4K الفضية مع الاشتراك السنوي (12 شهراً) يمكنك اختيار جهاز واحد أو جهازين أو 3 أجهزة تعمل بنفس الوقت.",
   h_eyebrow:"طريقة الاشتراك",h_title:"ثلاث خطوات فقط",
   h1_t:"راسلنا على الواتساب",h1_d:"أخبرنا بالباقة التي تهمّك ونوع جهازك.",
   h2_t:"جرّب مجاناً",h2_d:"نرسل لك تجربة مجانية لتتأكد من الجودة على جهازك.",
@@ -573,7 +573,7 @@ const T = {
   s_sub:"Suits most viewers, at a great price",s_chip:"Silver",
   s1:"High quality up to 4K UHD",s2:"Diverse entertainment content",s3:"Wide movie & series library",s4:"Works on all smart devices",s5:"Regular content updates",s6:"24/7 support",
   p_order_g:"Order Nanzbee8K",p_order_s:"Order Nanzbee4K",
-  p_dur:"Pick a duration, tap “Order”, and we send you the price and offers on WhatsApp",dur_title:"Subscription length",m1:"1 month",m3:"3 months",m6:"6 months",m12:"12 months",for_:" for ",fm1:"1 month",fm3:"3 months",fm6:"6 months",fm12:"12 months",dev_title:"Use your subscription on more than one device at the same time",dv_1:"1 device",dv_2:"2 devices",dv_3:"3 devices",dev_note:"Available with the 12-month plan only",fdv_2:" for 2 devices",fdv_3:" for 3 devices",q10:"Can I use the subscription on more than one device at the same time?",a10:"Yes. With the 12-month Nanzbee4K Silver plan you can choose 1, 2 or 3 devices running at the same time.",
+  p_dur:"Pick a duration, tap “Order”, and we send you the price and offers on WhatsApp",dur_title:"Subscription length",m1:"1 month",m3:"3 months",m6:"6 months",m12:"12 months",for_:" for ",fm1:"1 month",fm3:"3 months",fm6:"6 months",fm12:"12 months",dev_title:"How many devices do you want to use at the same time?",dv_1:"1 device",dv_2:"2 devices",dv_3:"3 devices",dev_note:"2 or 3 devices are available with the 12-month plan only",fdv_2:" for 2 devices",fdv_3:" for 3 devices",q10:"Can I use the subscription on more than one device at the same time?",a10:"Yes. With the 12-month Nanzbee4K Silver plan you can choose 1, 2 or 3 devices running at the same time.",
   h_eyebrow:"How it works",h_title:"Just three steps",
   h1_t:"Message us on WhatsApp",h1_d:"Tell us which plan you're interested in and your device type.",
   h2_t:"Try it free",h2_d:"We send you a free trial so you can check the quality on your device.",
