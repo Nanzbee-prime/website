@@ -106,7 +106,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(4,6,13,.85);backdrop-fil
 .r1{inset:3%;animation:spin 60s linear infinite}
 .r2{inset:-4%;border-style:solid;border-color:rgba(245,184,28,.12);animation:spin 90s linear infinite reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
-.hero-logo{position:absolute;left:50%;top:44%;width:86%;transform:translate(-50%,-50%);filter:drop-shadow(0 10px 30px rgba(0,0,0,.7))}
+.hero-logo{position:absolute;left:50%;top:44%;width:86%;height:auto;transform:translate(-50%,-50%);filter:drop-shadow(0 10px 30px rgba(0,0,0,.7))}
 .float{position:absolute;display:flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:16px;background:rgba(11,17,32,.88);backdrop-filter:blur(8px);width:max-content;animation:bob 5s ease-in-out infinite}
 [dir=rtl] .float{padding:8px 8px 8px 14px}
 .float img{width:74px;height:46px;object-fit:cover;border-radius:10px}
@@ -138,7 +138,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(4,6,13,.85);backdrop-fil
 .plan{position:relative;border-radius:26px;padding:20px 0 30px;background:linear-gradient(180deg,#0f1422,#0a0d16);display:flex;flex-direction:column}
 .plan.gold{border:2px solid var(--gold);box-shadow:0 0 70px -20px rgba(245,184,28,.55)}
 .plan.silver{border:2px solid #4a4f59;box-shadow:0 0 60px -25px rgba(207,211,218,.35)}
-.plan-art{display:block;width:calc(100% - 120px);max-width:340px;margin:8px auto 0;aspect-ratio:16/9;object-fit:cover;border-radius:16px;image-rendering:auto}
+.plan-art{display:block;height:auto;width:calc(100% - 120px);max-width:340px;margin:8px auto 0;aspect-ratio:16/9;object-fit:cover;border-radius:16px;image-rendering:auto}
 .gold .plan-art{box-shadow:0 0 0 1px rgba(245,184,28,.5),0 16px 40px -16px rgba(245,184,28,.6)}
 .silver .plan-art{box-shadow:0 0 0 1px rgba(207,211,218,.4),0 16px 40px -16px rgba(207,211,218,.35)}
 .plan .tag{position:absolute;top:-16px;inset-inline-start:28px;z-index:2;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#111;font-weight:800;font-size:.9rem;padding:5px 16px;border-radius:999px;display:flex;align-items:center;gap:6px}
@@ -310,7 +310,7 @@ footer .brand img{height:90px}
 
 <header>
   <div class="wrap nav">
-    <a href="#top" class="brand"><img src="/images/logo.png" alt="Nanzbee"></a>
+    <a href="#top" class="brand"><img src="/images/logo-sm.webp" alt="Nanzbee" width="360" height="186"></a>
     <nav class="nav-links">
       <a href="#features" data-i18n="nav_features">المميزات</a>
       <a href="#plans" data-i18n="nav_plans">الباقات</a>
@@ -337,9 +337,9 @@ footer .brand img{height:90px}
       <div class="hero-visual reveal" aria-hidden="true">
         <div class="orb"></div>
         <div class="ring r1"></div><div class="ring r2"></div>
-        <img class="hero-logo" src="/images/logo.png" alt="">
-        <a href="#plans" class="float f8" tabindex="-1"><img src="/images/nanzbee8k.jpg" alt=""><span><b class="gold-text">Nanzbee8K</b><small data-i18n="duo_gold">الباقة الذهبية</small></span></a>
-        <a href="#plans" class="float f4" tabindex="-1"><img src="/images/nanzbee4k.jpg" alt=""><span><b class="silver-text">Nanzbee4K</b><small data-i18n="duo_silver">الباقة الفضية</small></span></a>
+        <img class="hero-logo" src="/images/logo.webp" alt="" width="960" height="497" fetchpriority="high">
+        <a href="#plans" class="float f8" tabindex="-1"><img src="/images/nanzbee8k.webp" alt="" width="800" height="533"><span><b class="gold-text">Nanzbee8K</b><small data-i18n="duo_gold">الباقة الذهبية</small></span></a>
+        <a href="#plans" class="float f4" tabindex="-1"><img src="/images/nanzbee4k.webp" alt="" width="800" height="450"><span><b class="silver-text">Nanzbee4K</b><small data-i18n="duo_silver">الباقة الفضية</small></span></a>
       </div>
     </div>
     <div class="wrap">
@@ -426,7 +426,7 @@ footer .brand img{height:90px}
         <!-- GOLD -->
         <div class="plan gold reveal">
           <span class="tag"><svg><use href="#i-crown"></use></svg><span data-i18n="p_popular">الأكثر طلباً</span></span>
-          <img class="plan-art" src="/images/nanzbee8k.jpg" alt="Nanzbee8K">
+          <img class="plan-art" src="/images/nanzbee8k.webp" alt="Nanzbee8K" width="800" height="533" loading="lazy" decoding="async">
           <div class="plan-body">
           <div class="plan-head"><h3 class="gold-text">Nanzbee8K</h3><p><span data-i18n="g_sub">تجربتنا الأكثر تطوراً</span><span class="chip" data-i18n="g_chip">ذهبي</span></p></div>
           <div class="count"><b class="gold-text"><bdi>110,500+</bdi></b><span data-i18n="count_lbl">محتوى بين قنوات وأفلام ومسلسلات</span></div>
@@ -443,7 +443,7 @@ footer .brand img{height:90px}
         </div>
         <!-- SILVER -->
         <div class="plan silver reveal">
-          <img class="plan-art" src="/images/nanzbee4k.jpg" alt="Nanzbee4K">
+          <img class="plan-art" src="/images/nanzbee4k.webp" alt="Nanzbee4K" width="800" height="450" loading="lazy" decoding="async">
           <div class="plan-body">
           <div class="plan-head"><h3 class="silver-text">Nanzbee4K</h3><p><span data-i18n="s_sub">تناسب أغلب المشاهدين وبسعر مناسب</span><span class="chip" data-i18n="s_chip">فضي</span></p></div>
           <div class="count"><b class="silver-text"><bdi>90,500+</bdi></b><span data-i18n="count_lbl">محتوى بين قنوات وأفلام ومسلسلات</span></div>
@@ -534,7 +534,7 @@ Nanzbee4K هي الباقة الفضية: جودة عالية حتى 4K ومكت
 
 <footer>
   <div class="wrap">
-    <div class="brand"><img src="/images/logo.png" alt="Nanzbee"></div>
+    <div class="brand"><img src="/images/logo-sm.webp" alt="Nanzbee" width="360" height="186" loading="lazy" decoding="async"></div>
     <p class="ft-tag"><b data-i18n="ft_tag">اشتراك IPTV بجودة 4K و 8K</b><br><span data-i18n="ft_tag2">خدمة بث ترفيهية موثوقة في الخليج والدول العربية وأوروبا</span></p>
     <div class="socials">
       <a data-wa="general" target="_blank" rel="noopener" aria-label="WhatsApp" href="https://wa.me/96565759652?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%20Nanzbee"><svg><use href="#i-wa"></use></svg></a>
